@@ -1,0 +1,7 @@
+Flask>=2.2
+Flask-SQLAlchemy>=3.0
+Flask-Migrate>=4.0
+Flask-Cors>=3.0
+Flask-Limiter>=2.10
+flasgger>=0.9
+pytest>=7.0
